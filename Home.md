@@ -8,7 +8,11 @@
 > 
 > 解决方法很简单，首先在这里下载证书(http://curl.haxx.se/ca/cacert.pem), 然后再环境变量里设置SSL_CERT_FILE这个环境变量，并把value指向这个文件
 
-来源 [http://blog.csdn.net/leorowe/article/details/41968349](http://blog.csdn.net/leorowe/article/details/41968349)
+```bash
+set SSL_CERT_FILE=C:\path\to\cacert.pem
+```
+
+来源 [https://gist.github.com/fnichol/867550](https://gist.github.com/fnichol/867550)
 
 --------
 
